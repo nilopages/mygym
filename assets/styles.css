@@ -92,7 +92,7 @@ header { display:flex; justify-content:space-between; align-items:center; paddin
 h1,h2,p { margin:0; } p { line-height:1.8; }
 a { color:var(--red); text-underline-offset:3px; }
 .hero { padding:clamp(26px,6vw,65px) 0; display:grid; grid-template-columns:1fr auto; align-items:center; gap:22px; }
-.hero img { border-radius:50%; object-fit:contain; align-self:center; }
+.hero img { border-radius:0; object-fit:contain; align-self:center; }
 .eyebrow { font-size:13px; font-weight:600; color:var(--muted); }
 h1 { color:var(--red); font-size:clamp(31px,6vw,60px); line-height:1.22; margin:10px 0 14px; text-wrap:balance; }
 .button { margin-top:15px; display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:8px 20px; background:var(--red); color:#fff; text-decoration:none; border-radius:6px; font-weight:600; }
@@ -120,5 +120,4 @@ footer { border-top:1px solid var(--line); color:var(--muted); padding:15px 0 24
 
 .latin{white-space:nowrap;unicode-bidi:isolate;}
 
-/* Wide wordmark logo: no circular mask, it clips the arc and dumbbell ends */
-.site .hero img { border-radius: 0; }
+.addr{text-align:right;}
