@@ -133,3 +133,10 @@ footer { border-top:1px solid var(--line); color:var(--muted); padding:15px 0 24
   .hero img{ grid-column:1; grid-row:1; width:88px; height:88px; margin:0; }
   .hero .intro{ grid-column:1; grid-row:2; min-width:0; }
 }
+
+/* mygym banner: a 150x41 logo, so it sits above the text full width instead of in a 136px column */
+@media (min-width:481px){
+  .hero{ grid-template-columns:1fr !important; }
+  .hero img{ grid-column:1 !important; grid-row:1 !important; width:auto !important; max-width:260px !important; height:auto !important; max-height:none !important; margin:0 0 6px !important; align-self:start !important; }
+  .hero .intro{ grid-column:1 !important; grid-row:2 !important; }
+}
