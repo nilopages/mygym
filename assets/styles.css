@@ -121,3 +121,15 @@ footer { border-top:1px solid var(--line); color:var(--muted); padding:15px 0 24
 .latin{white-space:nowrap;unicode-bidi:isolate;}
 
 .addr{text-align:right;}
+
+/* hero: logo in its own column, text never wraps around it */
+@media (min-width:481px){
+  .hero{ grid-template-columns:minmax(0,1fr) 136px; align-items:start; gap:28px; }
+  .hero .intro{ grid-column:1; grid-row:1; min-width:0; }
+  .hero img{ grid-column:2; grid-row:1; width:136px; height:136px; margin:0; align-self:start; }
+}
+@media (max-width:480px){
+  .hero{ display:grid; grid-template-columns:1fr; gap:16px; align-items:start; }
+  .hero img{ grid-column:1; grid-row:1; width:88px; height:88px; margin:0; }
+  .hero .intro{ grid-column:1; grid-row:2; min-width:0; }
+}
